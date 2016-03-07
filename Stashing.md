@@ -20,7 +20,7 @@ Can be specified
 
 `-p` parameter will show the actual code diff.
 
-# pop, drop, like its hot
+# Pop, Drop, like its hot
 
 ```git stash drop```
 Drops the latest or can be specified.
