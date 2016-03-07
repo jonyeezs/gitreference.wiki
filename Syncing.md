@@ -1,0 +1,29 @@
+#### Push
+```git push origin <branch>```
+
+&lt;branch&gt; is your remote repository branch name.
+
+If the branch has a different name in the remote repository (eg: remote-branchie) you’d do this with: `git push origin <branch>:remote-branchie`
+
+#### Pull using Merge
+```
+git checkout <branch>
+git fetch
+git merge <remote>/<branch> --ff
+```
+Ensure you're on the &lt;branch&gt; you're trying to pull in the new changes from remote.
+
+`--ff` don't want to have more commits if we're just doing a pull.
+
+During this process you can check the diff before the merge: `git diff <branch> <remote>/<branch>`
+
+#### Pull with rebase
+
+Only use when:
+
+1. your changes do not deserve a separate branch
+3. or when the merge changes are very small
+
+```
+git pull --rebase origin <remote>/<branch>
+```
