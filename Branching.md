@@ -8,14 +8,17 @@ Fetch all remote branches first.
 
 _Don't recommend naming your local branch differently from your remote._
 
-# Merge branches
+# Merge two branches
 
 ```
+git fetch origin <headbranch>
 git checkout <branch>
-git merge <master>
-git merge --no-ff
+git merge FETCH_HEAD
+# resolve conflicts
+git commit
+git push origin HEAD
 ```
-keep merge commit history.
+&gt;headbranch&lt; would be the branch you want to merge into your current (checkout-ed) branch.
 
 # Switch to a branch
 
