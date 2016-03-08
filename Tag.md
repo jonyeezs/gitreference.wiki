@@ -1,11 +1,12 @@
-# Tag latest commit
-```git tag -a <tagname> -m '<somedescriptiontext>'```
-This doesn't push the tag to remote.
+# Create a tag
+```
+git tag -a <tagname> -m '<somedescriptiontext>'
+git push --follow-tags
+```
+
+Tags aren't automatically moved to remote so we'll have to push it.
 
 **To tag a previous commit** just add the commit hash at the end.
-
-# Push tags only to remote
-``` git push --follow-tags```
 
 # List tags
 ```git tag -l```
