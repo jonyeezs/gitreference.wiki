@@ -29,6 +29,6 @@ git push origin HEAD
 ```git branch -d <branch>```
 Delete <branch> safely. Won't delete if branch has unmerged changes. `-D` if you want to force.
 
-# Show all completely merged branches with current branch
+# Show all completely merged branches in current branch
 
 ```git branch --merged```
