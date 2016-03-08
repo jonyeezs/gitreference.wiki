@@ -14,9 +14,9 @@
                             V                                      \      
                            / \                                      ^
 | git bisect good |<--Yes /   \ No-->| git bisect bad |             | No                 
-         |                \   /              |                      |                
+         |                \   /              |                     / \                
          \                 \./               |     ( see msg [...is the first bad commit]? )  
-          \__________________________________|_________________^    |              |    
+          \__________________________________|_________________^   \ /             |    
                                                                     | Yes          | I messed up
                                                                     V              |
                                                            | git bisect reset |  <~'reset and do again
