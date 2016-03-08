@@ -1,4 +1,4 @@
-# View details of commits
+# View details of commits in local repo
 
 ```git log <remote>/<branch>..HEAD``` eg: git log origin/master..HEAD
 
