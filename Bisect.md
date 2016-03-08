@@ -1,4 +1,4 @@
-<pre>
+```
                   | git bisect start |
                             |
                             V
@@ -20,4 +20,4 @@
                                                                     | Yes          | I messed up
                                                                     V              |
                                                            | git bisect reset |  <~'reset and do again
-</pre>
+```
