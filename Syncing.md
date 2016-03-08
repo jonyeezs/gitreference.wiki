@@ -1,7 +1,7 @@
 # Push
 ```git push origin <branch>```
 
-&lt;branch&gt; is your remote repository branch name.
+&lt;branch&gt; is your local repository branch name.
 
 If the branch has a different name in the remote repository (eg: remote-branchie) you’d do this with: `git push origin <branch>:remote-branchie`
 
