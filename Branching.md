@@ -18,7 +18,7 @@ git merge FETCH_HEAD
 git commit
 git push origin HEAD
 ```
-&gt;headbranch&lt; would be the branch you want to merge into your current (checkout-ed) branch.
+`<headbranch>` would be the branch you want to merge into your current (checkout-ed) branch.
 
 # Switch to a branch
 
