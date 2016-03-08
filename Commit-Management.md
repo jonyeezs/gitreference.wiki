@@ -2,6 +2,36 @@
 
 ```git log <remote>/<branch>..HEAD``` eg: git log origin/master..HEAD
 
+# Unstage files that can't be reset
+
+Usually due to the EOL control characters conflicting with remote or something. Google has much to say about this. But this is a quick fix to it
+
+```
+git rm --cached -r
+git reset --hard <remote>/<branch> # eg: git reset --hard origin/master
+```
+
 # Revert a commit that's already in remote
+
 ```git revert <hash>```
-use `-n` if you want to revert more than one commit. This won't make a commit but make changes to your index/staging first.
+
+use `-n` if you want to revert more than one commit. This won't push a commit just yet but make changes to your index/staging first, so you can revert multiple hashes into one commit.
+
+# Reset commits to staging without affecting any current changes in the workspace
+
+```git reset --soft <commit>```
+
+If your commit looks like this:
+<pre>
+commit asd235
+commit fs34ws
+</pre>
+and you wish to reset asd235, set `<commit>` to fs34ws. Or use `HEAD~1` as hash to reset 1 commit before the head
+
+# Delete commit by reset
+
+```git reset --hard <commit>``` Use this if you don't want to keep that commit changes. Specify the commit as you would with soft.
+
+# Clear untracked files
+
+```git clean -d -f```
