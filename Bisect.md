@@ -8,11 +8,11 @@
               | git bisect bad <commit> | ~ where <commit> is the known failing
                             |
                             V
-                  ( is workspace working? )  <__________________
-                            |                                   \
+                  ( is workspace working? )  <___________________
                             |                                    \
-                            |                                     \      
-                           / \                                     \
+                            |                                     \
+                            V                                      \      
+                           / \                                      ^
 | git bisect good |<--Yes /   \ No-->| git bisect bad |             | No                 
          |                \   /              |                      |                
          \                 \./               |     ( see msg [...is the first bad commit]? )  
