@@ -27,3 +27,6 @@ Only use when:
 ```
 git pull --rebase origin <remote>/<branch>
 ```
+
+# Merge or Rebase?
+![](https://github.com/jonyeezs/gitcheat/blob/master/images/rebase-or-merge.png)
