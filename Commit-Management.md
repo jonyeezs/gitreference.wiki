@@ -7,7 +7,7 @@
 Usually due to the EOL control characters conflicting with remote or something. Google has much to say about this. But this is a quick fix to it
 
 ```
-git rm --cached -r
+git rm --cached -r .
 git reset --hard <remote>/<branch> # eg: git reset --hard origin/master
 ```
 
