@@ -5,6 +5,11 @@
 
 If the branch has a different name in the remote repository (eg: remote-branchie) you’d do this with: `git push origin <branch>:remote-branchie`
 
+# Push a commit to another branch
+
+If you're working in a branch and realise you want to move that commit to another branch, here's how:
+```git push <remote> <branch with new changes>:<branch you are pushing to> ```
+
 # Pull using Merge
 ```
 git checkout <branch>
