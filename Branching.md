@@ -1,10 +1,10 @@
 # Link a new local branch to existing remote branch
 
 ```
-git fetch --all
+git fetch -p --all
 git checkout --track <remote>/<branch>
 ```
-Fetch all remote branches first.
+Fetch all remote branches first. The `-p` prunes/removes all stale reference (ie: branches, tags, etc that no longer exist)
 
 _Don't recommend naming your local branch differently from your remote._
 
@@ -32,3 +32,6 @@ Delete <branch> safely. Won't delete if branch has unmerged changes. `-D` if you
 # Show all completely merged branches in current branch
 
 ```git branch --merged```
+
+**Note: only works if you have the branches tracked locally**
+
