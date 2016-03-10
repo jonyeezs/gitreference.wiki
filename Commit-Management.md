@@ -36,6 +36,8 @@ and you wish to reset asd235, set `<commit>` to fs34ws. Or use `HEAD~1` as hash 
 
 ```git reset --hard <commit>``` Use this if you don't want to keep that commit changes. Specify the commit as you would with soft.
 
-# Clear untracked files
+# Clear untracked files (by stashing)
 
-```git clean -d -f```
+I'm a doofus, sometimes i accidentally clean files i want. To stop making me make mistakes, instead of cleaning them, we'll stash it (like a recycle bin!) and i can go and drop it in the future.
+ 
+```stash --keep-index --include-untracked```
