@@ -26,7 +26,7 @@ _Disclaimer: images are taken from other sites that i find very useful. Look at 
  * [Revert a commit that's already in remote](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#revert-a-commit-thats-already-in-remote)
  * [Reset commits to staging without affecting any current changes in the orkspace](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#reset-commits-to-staging-without-affecting-any-current-changes-in-the-workspace)
  * [Delete commit by reset](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#delete-commit-by-reset)
- * [Clear untracked files](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#clear-untracked-files)
+ * [Clear untracked files (by stashing)](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#clear-untracked-files)
 8. Log
  * [Find logs with filter](https://github.com/jonyeezs/gitcheat/wiki/Log#find-logs-with-filter)
  * [Find all commits for a file](https://github.com/jonyeezs/gitcheat/wiki/Log#find-all-commits-for-a-file)
