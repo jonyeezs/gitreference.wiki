@@ -2,6 +2,10 @@
 
 ```git log <remote>/<branch>..HEAD``` eg: git log origin/master..HEAD
 
+# View changes of file in staging
+
+```git diff --staged <filename>```
+
 # Unstage files that can't be checkout
 
 Usually due to the EOL control characters conflicting with remote or something. Google has much to say about this. But this is a quick fix to it
