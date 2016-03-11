@@ -20,6 +20,12 @@ git push origin HEAD
 ```
 `<headbranch>` would be the branch you want to merge into your current (checkout-ed) branch.
 
+# Create a new branch off an existing branch and push it to remote
+
+```
+git checkout -b <newbranch> <branchoff>
+git push -u origin <newbranch>
+```
 # Switch to a branch
 
 ```git checkout <branch>``` change to <branch> existing in the local repository
