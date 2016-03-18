@@ -26,3 +26,10 @@ you can use this for:
 Source: http://stackoverflow.com/q/5188320/1391963
 
 best to make this into an alias
+
+# View archived of previous commits' position you have been 
+Each time a branch is updated to point to a new reference, an entry is written in the reflog to say where you were.
+
+`git reflog`
+
+Here's [a good blog](http://alblue.bandlem.com/2011/05/git-tip-of-week-reflogs.html) to understand better
