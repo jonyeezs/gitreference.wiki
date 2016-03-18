@@ -1,3 +1,6 @@
+# Merge or Rebase?
+![](https://github.com/jonyeezs/gitcheat/blob/master/images/rebase-or-merge.png)
+
 # Push
 ```git push origin <branch>```
 
@@ -32,9 +35,6 @@ Only use when:
 ```
 git pull --rebase origin <remote>/<branch>
 ```
-
-# Merge or Rebase?
-![](https://github.com/jonyeezs/gitcheat/blob/master/images/rebase-or-merge.png)
 
 # git pull error: ref refs/remote/{branchatfault} is at {hash} but expected {hash}
 Happened when someone forced push and upset the balance. Or someone created a branch with the same name but different letter casing.
