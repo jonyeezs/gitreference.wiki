@@ -4,6 +4,8 @@ _Disclaimer: images are taken from other sites that i find very useful. Look at 
 
 1. [Get your Git up](https://github.com/jonyeezs/gitcheat/wiki/Getting-your-Git-up)
 1. [Common conventions in this Cheatsheet](https://github.com/jonyeezs/gitcheat/wiki#common-conventions-in-this-cheatsheet)
+1. [Useful stuff and housekeeping](https://github.com/jonyeezs/gitcheat/wiki/Useful-stuff-and-housekeeping)
+ * [Cleanup unnecessary files and optimize the local repository](https://github.com/jonyeezs/gitcheat/wiki/Useful-stuff-and-housekeeping#cleanup-unnecessary-files-and-optimize-the-local-repository)
 1. Git Transport Overview [link](https://github.com/jonyeezs/gitcheat/wiki/Git-Transport-Overview)
 1. Create [link](https://github.com/jonyeezs/gitcheat/wiki/Create)
 1. Syncing
