@@ -20,6 +20,9 @@ you can use this for:
 2. **commit hashes** `0de96..56313`
 3. **branches** `feature\me..origin\feature\me`
 
-# See recently used branches (i.e. branches ordered by most recent commit)
-`git for-each-ref --sort=-committerdate refs/heads/ | head`
+# See recently used branches by the last commit (i.e. branches ordered by most recent commit)
+`git for-each-ref --sort=committerdate refs/heads/ --format='%(HEAD) %(color:cyan)%(refname:short)%(color:reset) - %(color:red)%(objectname:short)%(color:reset) %(contents:subject) | %(color:magenta)%(authorname) (%(color:green)%(committerdate:relative)%(color:reset))'`
+
 Source: http://stackoverflow.com/q/5188320/1391963
+
+best to make this into an alias
