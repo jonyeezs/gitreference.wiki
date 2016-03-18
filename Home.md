@@ -7,9 +7,11 @@ _Disclaimer: images are taken from other sites that i find very useful. Look at 
 1. Git Transport Overview [link](https://github.com/jonyeezs/gitcheat/wiki/Git-Transport-Overview)
 1. Create [link](https://github.com/jonyeezs/gitcheat/wiki/Create)
 1. Syncing
+ * [Merge or Rebase?](https://github.com/jonyeezs/gitcheat/wiki/Syncing#merge-or-rebase)
  * [Push](https://github.com/jonyeezs/gitcheat/wiki/Syncing#push)
  * [Pull using Merge](https://github.com/jonyeezs/gitcheat/wiki/Syncing#pull-using-mergebranch)
  * [Pull with rebase](https://github.com/jonyeezs/gitcheat/wiki/Syncing#pull-with-rebase)
+ * [git pull error: ref refs/remote/{branchatfault} is at {hash} but expected {hash}](https://github.com/jonyeezs/gitcheat/wiki/Syncing#git-pull-error-ref-refsremotebranchatfault-is-at-hash-but-expected-hash)
 1. Branching
  * [Link a new local branch to existing remote branch](https://github.com/jonyeezs/gitcheat/wiki/Branching#link-a-new-local-branch-to-existing-remote-branch)
  * [Merge branches](https://github.com/jonyeezs/gitcheat/wiki/Branching#merge-branches)
