@@ -15,3 +15,6 @@ limits to commits whose log message has a line that matches <pattern>
 ```git log <previous>..<tillnow>```
 
 you can use this for **tag names** and **commit hashes**
+
+# See recently used branches (i.e. branches ordered by most recent commit)
+`git for-each-ref --sort=-committerdate refs/heads/ | head` Source: http://stackoverflow.com/q/5188320/1391963
