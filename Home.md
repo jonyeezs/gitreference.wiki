@@ -36,6 +36,7 @@ _Disclaimer: images are taken from other sites that i find very useful. Look at 
  * [Show files involved in the commit](https://github.com/jonyeezs/gitcheat/wiki/Log#show-files-involved-in-the-commit)
  * [Show all commits of a range](https://github.com/jonyeezs/gitcheat/wiki/Log#show-all-commits-of-a-range)
  * [See recently used branches (i.e. branches ordered by most recent commit)](https://github.com/jonyeezs/gitcheat/wiki/Log#see-recently-used-branches-ie-branches-ordered-by-most-recent-commit)
+ * [View archived of previous commits' position you have been](https://github.com/jonyeezs/gitcheat/wiki/Log#view-archived-of-previous-commits-position-you-have-been)
 1. Tag
  * [Create a tag](https://github.com/jonyeezs/gitcheat/wiki/Tag#tag-latest-commit)
  * [List tags](https://github.com/jonyeezs/gitcheat/wiki/Tag#list-tags)
