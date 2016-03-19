@@ -1,3 +1,6 @@
+# Add only staged files (both modified and deleted) to commit (ignores untracked)
+`git add -u`
+
 # View details of commits in local repo
 
 ```git log <remote>/<branch>..HEAD``` eg: git log origin/master..HEAD
