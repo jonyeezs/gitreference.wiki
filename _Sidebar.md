@@ -1,3 +1,4 @@
+## Contents
 ### [Get your Git up](https://github.com/jonyeezs/gitcheat/wiki/Getting-your-Git-up)
 ### [Common conventions in this Cheatsheet](https://github.com/jonyeezs/gitcheat/wiki#common-conventions-in-this-cheatsheet)
 
