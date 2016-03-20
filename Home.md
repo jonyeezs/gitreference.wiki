@@ -14,6 +14,7 @@ _Disclaimer: images are taken from other sites that i find very useful. Look at 
  * [Pull using Merge](https://github.com/jonyeezs/gitcheat/wiki/Syncing#pull-using-mergebranch)
  * [Pull with rebase](https://github.com/jonyeezs/gitcheat/wiki/Syncing#pull-with-rebase)
  * [git pull error: ref refs/remote/{branchatfault} is at {hash} but expected {hash}](https://github.com/jonyeezs/gitcheat/wiki/Syncing#git-pull-error-ref-refsremotebranchatfault-is-at-hash-but-expected-hash)
+ * [Your branch and origin have diverged; and can't pull remote](https://github.com/jonyeezs/gitcheat/wiki/Syncing/_edit#your-branch-and-origin-have-diverged-and-cant-pull-remote)
 1. Branching
  * [Link a new local branch to existing remote branch](https://github.com/jonyeezs/gitcheat/wiki/Branching#link-a-new-local-branch-to-existing-remote-branch)
  * [Merge branches](https://github.com/jonyeezs/gitcheat/wiki/Branching#merge-branches)
