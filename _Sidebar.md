@@ -1,8 +1,9 @@
 ## Contents
-### [Get your Git up](https://github.com/jonyeezs/gitcheat/wiki/Getting-your-Git-up)
-### [Common conventions in this Cheatsheet](https://github.com/jonyeezs/gitcheat/wiki#common-conventions-in-this-cheatsheet)
+### Get your Git up [link](https://github.com/jonyeezs/gitcheat/wiki/Getting-your-Git-up)
+### Common conventions in this Cheatsheet [link](https://github.com/jonyeezs/gitcheat/wiki#common-conventions-in-this-cheatsheet)
 
-1. [Useful stuff and housekeeping](https://github.com/jonyeezs/gitcheat/wiki/Useful-stuff-and-housekeeping)
+### Useful stuff and housekeeping 
+
 1. [Cleanup unnecessary files and optimize the local repository](https://github.com/jonyeezs/gitcheat/wiki/Useful-stuff-and-housekeeping#cleanup-unnecessary-files-and-optimize-the-local-repository)
 
 ### Git Transport Overview [link](https://github.com/jonyeezs/gitcheat/wiki/Git-Transport-Overview)
