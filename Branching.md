@@ -1,5 +1,6 @@
-# Link a new local branch to existing remote branch
+# If can't checkout new remote branch
 
+You would usually do this after a `git fetch`: `git checkout <remotebranch>`. But if that doesn't work do this:
 ```
 git fetch -p --all
 git checkout --track <remote>/<branch>
