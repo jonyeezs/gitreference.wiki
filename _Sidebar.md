@@ -21,7 +21,7 @@
 
 ### Branching
 
-1. [Link a new local branch to existing remote branch](https://github.com/jonyeezs/gitcheat/wiki/Branching#link-a-new-local-branch-to-existing-remote-branch)
+1. [If can't checkout new remote branch](https://github.com/jonyeezs/gitcheat/wiki/Branching#if-cant-checkout-new-remote-branch)
 1. [Merge branches](https://github.com/jonyeezs/gitcheat/wiki/Branching#merge-branches)
 1. [Switch to a branch](https://github.com/jonyeezs/gitcheat/wiki/Branching#switch-to-a-branch)
 1. [Delete](https://github.com/jonyeezs/gitcheat/wiki/Branching#delete)
