@@ -1,27 +1,38 @@
 ### [Get your Git up](https://github.com/jonyeezs/gitcheat/wiki/Getting-your-Git-up)
 ### [Common conventions in this Cheatsheet](https://github.com/jonyeezs/gitcheat/wiki#common-conventions-in-this-cheatsheet)
+
 1. [Useful stuff and housekeeping](https://github.com/jonyeezs/gitcheat/wiki/Useful-stuff-and-housekeeping)
 1. [Cleanup unnecessary files and optimize the local repository](https://github.com/jonyeezs/gitcheat/wiki/Useful-stuff-and-housekeeping#cleanup-unnecessary-files-and-optimize-the-local-repository)
+
 ### Git Transport Overview [link](https://github.com/jonyeezs/gitcheat/wiki/Git-Transport-Overview)
+
 ### Create [link](https://github.com/jonyeezs/gitcheat/wiki/Create)
+
 ### Syncing
+
 1. [Merge or Rebase?](https://github.com/jonyeezs/gitcheat/wiki/Syncing#merge-or-rebase)
 1. [Push](https://github.com/jonyeezs/gitcheat/wiki/Syncing#push)
 1. [Pull using Merge](https://github.com/jonyeezs/gitcheat/wiki/Syncing#pull-using-mergebranch)
 1. [Pull with rebase](https://github.com/jonyeezs/gitcheat/wiki/Syncing#pull-with-rebase)
 1. [git pull error: ref refs/remote/{branchatfault} is at {hash} but expected {hash}](https://github.com/jonyeezs/gitcheat/wiki/Syncing#git-pull-error-ref-refsremotebranchatfault-is-at-hash-but-expected-hash)
 1. [Your branch and origin have diverged; and can't pull remote](https://github.com/jonyeezs/gitcheat/wiki/Syncing/_edit#your-branch-and-origin-have-diverged-and-cant-pull-remote)
+
 ### Branching
+
 1. [Link a new local branch to existing remote branch](https://github.com/jonyeezs/gitcheat/wiki/Branching#link-a-new-local-branch-to-existing-remote-branch)
 1. [Merge branches](https://github.com/jonyeezs/gitcheat/wiki/Branching#merge-branches)
 1. [Switch to a branch](https://github.com/jonyeezs/gitcheat/wiki/Branching#switch-to-a-branch)
 1. [Delete](https://github.com/jonyeezs/gitcheat/wiki/Branching#delete)
 1. [Show all completely merged branches in current branch](https://github.com/jonyeezs/gitcheat/wiki/Branching#show-all-completely-merged-branches-with-current-branch)
+
 ### Stashing
+
 1. [Saving](https://github.com/jonyeezs/gitcheat/wiki/Stashing#saving)
 1. [Show diffs](https://github.com/jonyeezs/gitcheat/wiki/Stashing#show-diffs)
 1. [Pop, Drop, like it's hot](https://github.com/jonyeezs/gitcheat/wiki/Stashing#pop-drop-like-its-hot)
+
 ### Commit Management
+
 1. [Add only staged files (both modified and deleted) to commit (ignores untracked)](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#add-only-staged-files-both-modified-and-deleted-to-commit-ignores-untracked)
 1. [View details of commits in local repo](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#view-details-of-commits)
 1. [View changes of file in staging](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#view-changes-of-file-in-staging)
@@ -30,17 +41,22 @@
 1. [Reset commits to staging without affecting any current changes in the orkspace](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#reset-commits-to-staging-without-affecting-any-current-changes-in-the-workspace)
 1. [Delete commit by reset](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#delete-commit-by-reset)
 1. [Clear untracked files (by stashing)](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#clear-untracked-files)
+
 ### Log
+
 1. [Find logs with filter](https://github.com/jonyeezs/gitcheat/wiki/Log#find-logs-with-filter)
 1. [Find all commits for a file](https://github.com/jonyeezs/gitcheat/wiki/Log#find-all-commits-for-a-file)
 1. [Show files involved in the commit](https://github.com/jonyeezs/gitcheat/wiki/Log#show-files-involved-in-the-commit)
 1. [Show all commits of a range](https://github.com/jonyeezs/gitcheat/wiki/Log#show-all-commits-of-a-range)
 1. [See recently used branches (i.e. branches ordered by most recent commit)](https://github.com/jonyeezs/gitcheat/wiki/Log#see-recently-used-branches-ie-branches-ordered-by-most-recent-commit)
 1. [View archived of previous commits' position you have been](https://github.com/jonyeezs/gitcheat/wiki/Log#view-archived-of-previous-commits-position-you-have-been)
+
 ### Tag
+
 1. [Create a tag](https://github.com/jonyeezs/gitcheat/wiki/Tag#tag-latest-commit)
 1. [List tags](https://github.com/jonyeezs/gitcheat/wiki/Tag#list-tags)
 1. [List tags and its commit hash](https://github.com/jonyeezs/gitcheat/wiki/Tag#list-tags-and-its-commit-hash)
 1. [Show tag information, commits, description, etc](https://github.com/jonyeezs/gitcheat/wiki/Tag#show-tag-information-commits-description-etc)
 1. [Checkout to a tag](https://github.com/jonyeezs/gitcheat/wiki/Tag#checkout-to-a-tag)
+
 ### How to Bisect [link](https://github.com/jonyeezs/gitcheat/wiki/Bisect)
