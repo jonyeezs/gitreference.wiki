@@ -1,4 +1,4 @@
-1. [Get your Git up](https://github.com/jonyeezs/gitcheat/wiki/Getting-your-Git-up)
+### [Get your Git up](https://github.com/jonyeezs/gitcheat/wiki/Getting-your-Git-up)
 1. [Common conventions in this Cheatsheet](https://github.com/jonyeezs/gitcheat/wiki#common-conventions-in-this-cheatsheet)
 1. [Useful stuff and housekeeping](https://github.com/jonyeezs/gitcheat/wiki/Useful-stuff-and-housekeeping)
  * [Cleanup unnecessary files and optimize the local repository](https://github.com/jonyeezs/gitcheat/wiki/Useful-stuff-and-housekeeping#cleanup-unnecessary-files-and-optimize-the-local-repository)
