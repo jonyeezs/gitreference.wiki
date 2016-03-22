@@ -19,9 +19,15 @@ git config --global user.email johndoe@example.com
 
 ## Using [atom](https://atom.io/) as your core editor (with it installed)
   ```
-git config --global core.editor "atom --safe --wait"
+git config --global core.editor "atom --wait"
   ```
 `--safe` to not load all the packages (quicker loadtime) and `--wait` to return to your console when atom closes.
+
+If you find that closing the editor doesn't bring you back to cmd, try this instead:
+```
+git config --global core.editor "'C:\Users\vagrant\AppData\Local\atom\bin\atom.cmd' --wait"
+```
+Where your atom.cmd would be. You can test it doing this: `git config -e`
 
 ## Create global gitignore and use my [gitignore example](https://gist.github.com/jonyeezs/82ce2d65b5817927a03f)
  ```
