@@ -2,6 +2,9 @@
 
 _Disclaimer: images are taken from other sites that i find very useful. Look at [references.md](https://github.com/jonyeezs/gitcheat/blob/master/images/references.md) in the image folder for the citations._
 
+Not much of a "_cheatsheet_" as there's more contents here than you'd wish for a chit.
+
+But this would be alot of scenarios that I encountered, and had to SO-ed it; so this is more like a compile of useful git things.
 
 ## Common conventions
 `<remote>/<branch>` is the name of the remote branch. 
