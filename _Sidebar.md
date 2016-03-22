@@ -25,6 +25,7 @@
 
 1. [If can't checkout new remote branch](https://github.com/jonyeezs/gitcheat/wiki/Branching#if-cant-checkout-new-remote-branch)
 1. [Merge branches](https://github.com/jonyeezs/gitcheat/wiki/Branching#merge-branches)
+1. [Create a new branch on local and then push to remote](https://github.com/jonyeezs/gitcheat/wiki/Branching#create-a-new-branch-on-local-and-then-push-to-remote)
 1. [Switch to a branch](https://github.com/jonyeezs/gitcheat/wiki/Branching#switch-to-a-branch)
 1. [Delete](https://github.com/jonyeezs/gitcheat/wiki/Branching#delete)
 1. [Show all completely merged branches in current branch](https://github.com/jonyeezs/gitcheat/wiki/Branching#show-all-completely-merged-branches-with-current-branch)
