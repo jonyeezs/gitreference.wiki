@@ -18,6 +18,7 @@ git config --global user.email johndoe@example.com
   ```
 
 ## Using [atom](https://atom.io/) as your core editor (with it installed)
+********This actually doesn't work!********
   ```
 git config --global core.editor "atom --wait"
   ```
