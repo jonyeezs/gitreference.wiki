@@ -11,7 +11,11 @@
 
 # Unstage files that can't be checkout
 
-Usually due to the EOL control characters conflicting with remote or something. Google has much to say about this. But this is a quick fix to it
+Usually due to the EOL control characters conflicting with remote or something. Google has much to say about this.
+
+Try changing your git config `git config core.filemode false`
+
+Or reload your whole local repo with this:
 
 ```
 git rm --cached -r .
