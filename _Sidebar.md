@@ -67,4 +67,4 @@
  1. [Show tag information, commits, description, etc](https://github.com/jonyeezs/gitcheat/wiki/Tag#show-tag-information-commits-description-etc)
  1. [Checkout to a tag](https://github.com/jonyeezs/gitcheat/wiki/Tag#checkout-to-a-tag)
 
-1. **How to Bisect** [link](https://github.com/jonyeezs/gitcheat/wiki/Bisect)
+1. [**How to Bisect**](https://github.com/jonyeezs/gitcheat/wiki/Bisect)
