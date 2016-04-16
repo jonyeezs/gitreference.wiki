@@ -1,18 +1,18 @@
 **Contents**
 
-**Get your Git up** [link](https://github.com/jonyeezs/gitcheat/wiki/Getting-your-Git-up)
+**[Get your Git up](https://github.com/jonyeezs/gitcheat/wiki/Getting-your-Git-up)**
 
-**Common conventions in this Cheatsheet** [link](https://github.com/jonyeezs/gitcheat/wiki#common-conventions-in-this-cheatsheet)
-
+**[Common conventions in this Cheatsheet](https://github.com/jonyeezs/gitcheat/wiki#common-conventions-in-this-cheatsheet)
+**
 **Useful stuff and housekeeping** 
 
 1. [Remove all non-existent remote-tracking branch from local](https://github.com/jonyeezs/gitcheat/wiki/Useful-stuff-and-housekeeping#remove-all-non-existent-remote-tracking-branch-from-local)
 1. [Clean-up local branches](https://github.com/jonyeezs/gitcheat/wiki/Useful-stuff-and-housekeeping#clean-up-local-branches)
 1. [Cleanup unnecessary files and optimize the local repository](https://github.com/jonyeezs/gitcheat/wiki/Useful-stuff-and-housekeeping#cleanup-unnecessary-files-and-optimize-the-local-repository)
 
-**Git Transport Overview** [link](https://github.com/jonyeezs/gitcheat/wiki/Git-Transport-Overview)
+**[Git Transport Overview](https://github.com/jonyeezs/gitcheat/wiki/Git-Transport-Overview)**
 
-**Create** [link](https://github.com/jonyeezs/gitcheat/wiki/Create)
+**[Create](https://github.com/jonyeezs/gitcheat/wiki/Create)**
 
 **Syncing**
 
