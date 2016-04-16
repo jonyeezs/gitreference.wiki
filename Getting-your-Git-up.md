@@ -17,9 +17,9 @@ git config --global user.name "John Doe"
 git config --global user.email johndoe@example.com
   ```
 
-## Using [atom](https://atom.io/) as your core editor
+## Using Atom as your core editor
 
-Install atom version 1.7 and above.
+Install [atom](https://atom.io/) version 1.7 and above.
 
 Preference on this may vary over time. One of the peeves is the load time of atom to just edit something minor.
 
@@ -28,7 +28,7 @@ git config --global core.editor "atom --wait --safe"
   ```
 `--safe` to not load all the packages (quicker loadtime) and `--wait` to return to your console when atom closes.
 
-Where your atom.cmd would be. You can test it doing this: `git config -e`
+You can test how opening it in atom feels with this command `git config -e`
 
 ## Create global gitignore and use my [gitignore example](https://gist.github.com/jonyeezs/82ce2d65b5817927a03f)
  ```
