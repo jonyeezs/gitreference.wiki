@@ -17,7 +17,7 @@ git config --global user.name "John Doe"
 git config --global user.email johndoe@example.com
   ```
 
-## Using [atom](https://atom.io/) as your core editor (with it installed)
+## Using [atom](https://atom.io/) as your core editor
 
 Install atom version 1.7 and above.
 
