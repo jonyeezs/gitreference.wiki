@@ -34,10 +34,7 @@ You can test how opening it in atom feels with this command `git config -e`
 
 1. Create the file `atom ~/.gitignore_global` (example using atom editor)
 2. Copy the .gitignore from my [gitignore example](https://gist.github.com/jonyeezs/82ce2d65b5817927a03f)
-3. Profit with command below
-```
-git config --global core.excludesfile ~/.gitignore_global
- ```
+3. Profit with `git config --global core.excludesfile ~/.gitignore_global`
 
 ## Show the common ancestor when git merge
 This allows you to visually understand the state was before your commit and the remote's commit. This will help you understand the difference.
