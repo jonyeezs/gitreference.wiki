@@ -30,10 +30,13 @@ git config --global core.editor "atom --wait --safe"
 
 You can test how opening it in atom feels with this command `git config -e`
 
-## Create global gitignore and use my [gitignore example](https://gist.github.com/jonyeezs/82ce2d65b5817927a03f)
- ```
+## Create global gitignore
+
+1. Create the file `atom ~/.gitignore_global` (example using atom editor)
+2. Copy the .gitignore from my [gitignore example](https://gist.github.com/jonyeezs/82ce2d65b5817927a03f)
+3. Profit with command below
+```
 git config --global core.excludesfile ~/.gitignore_global
-atom ~/.gitignore_global
  ```
 
 ## Show the common ancestor when git merge
