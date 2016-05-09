@@ -14,3 +14,7 @@ If you want to know what the naming convention of your branch is, type in `git b
 
 
 `origin` is an alias on your system for a particular remote repository. It's not actually a property of that repository.
+
+
+## Some Cool websites
+[Visualized git examples](http://onlywei.github.io/explain-git-with-d3)
