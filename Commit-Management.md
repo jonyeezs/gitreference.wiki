@@ -1,3 +1,6 @@
+# Git Diff Explained in picture
+![](https://github.com/jonyeezs/gitcheat/blob/master/images/gitdiff.png)
+
 # Add only staged files (both modified and deleted) to commit (ignores untracked)
 `git add -u`
 
