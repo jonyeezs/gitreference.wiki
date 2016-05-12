@@ -6,6 +6,12 @@ Not much of a "_cheatsheet_" as there's more contents here than you'd wish for a
 
 But this would be alot of scenarios that I encountered, and had to SO-ed it; so this is more like a compile of useful git things.
 
+## Git Overview
+
+Here's a few links to understand concept of git better:
+
+* [git transport (or the different stages of git)](https://github.com/jonyeezs/gitcheat/wiki/Git-Transport-Overview)
+
 ## Common conventions
 `<remote>/<branch>` is the name of the remote branch. 
 
