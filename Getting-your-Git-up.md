@@ -36,6 +36,11 @@ You can test how opening it in atom feels with this command `git config -e`
 2. Copy the .gitignore from my [gitignore example](https://gist.github.com/jonyeezs/82ce2d65b5817927a03f)
 3. Profit with `git config --global core.excludesfile ~/.gitignore_global`
 
+## Posh-git - git for powershell
+This is an awesome extension of git for powershell. If you're a powershell user, this is a must!
+
+Have a look to see what it provides: https://github.com/dahlbyk/posh-git
+
 ## Show the common ancestor when git merge
 This allows you to visually understand the state was before your commit and the remote's commit. This will help you understand the difference.
 
@@ -60,4 +65,3 @@ git config --global alias.mg 'mergetool -y'
  ```
 git config --global alias.df 'difftool -y'
  ```
-
