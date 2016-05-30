@@ -27,9 +27,9 @@ I haven't really look into all of it before so can really recommend them. But I'
 
 Here are my changes from default:
 ```
-set mainfont {Monaco 10}
-set textfont {Monaco 10}
-set uifont {(Monaco} 10}
+set mainfont {Helvetica 10}
+set textfont {Consolas 10}
+set uifont {Helvetica 10 bold}
 set tabstop 4
 set wrapcomment word
 ```
