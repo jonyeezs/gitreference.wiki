@@ -9,7 +9,7 @@ _This is taken from [lostechies.com](https://lostechies.com) with a bit of modif
 
 ## Quick tips on how to use it
 
-1. Show everything *-* `gitk --all`
+1. Show everything **-** `gitk --all`
 1. Show all branches that matches the given shell glob pattern **-** `gitk --branches=hotfix/*`
 1. Show tags (this can be combine with --branches to show the branch _and_ tags) **-** `gitk --tags`
 1. After a merge stops with conflicts, show the commits between two branches (i.e. the HEAD and the MERGE_HEAD) that modify the conflicted files **-** `gitk --merge`
