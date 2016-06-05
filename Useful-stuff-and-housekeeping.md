@@ -20,3 +20,8 @@ git branch --no-merged
 
 # Cleanup unnecessary files and optimize the local repository
 `git-gc`
+
+Runs a number of housekeeping tasks within the current repository, such as compressing file revisions (to reduce disk space and increase performance) and removing unreachable objects which may have been created from prior invocations of git add.
+
+Users are encouraged to run this task on a regular basis within each repository to maintain good disk space utilization and good operating performance.
+_(taken straight from the man)_
