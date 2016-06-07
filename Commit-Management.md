@@ -20,6 +20,9 @@ Now your work is saved on the branch "my-saved-work" in case you decide you want
 # Add only staged files (both modified and deleted) to commit (ignores untracked)
 `git add -u`
 
+# Add a file despite listed in gitignore
+`git add --force my/ignore/file.foo`
+
 # View details of commits in local repo
 
 ```git log <remote>/<branch>..HEAD``` eg: git log origin/master..HEAD
