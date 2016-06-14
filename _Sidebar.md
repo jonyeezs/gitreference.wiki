@@ -20,7 +20,7 @@
 
 ***
 
-**Syncing**
+### Syncing
 
  1. [Merge or Rebase?](https://github.com/jonyeezs/gitcheat/wiki/Syncing#merge-or-rebase)
  1. [Push](https://github.com/jonyeezs/gitcheat/wiki/Syncing#push)
@@ -32,7 +32,7 @@
 
 ***
 
-**Branching**
+### Branching
 
  1. [If can't checkout new remote branch](https://github.com/jonyeezs/gitcheat/wiki/Branching#if-cant-checkout-new-remote-branch)
  1. [Merge branches](https://github.com/jonyeezs/gitcheat/wiki/Branching#merge-branches)
@@ -43,7 +43,7 @@
 
 ***
 
-**Stashing**
+### Stashing
 
  1. [Saving](https://github.com/jonyeezs/gitcheat/wiki/Stashing#saving)
  1. [Show diffs](https://github.com/jonyeezs/gitcheat/wiki/Stashing#show-diffs)
@@ -51,7 +51,7 @@
 
 ***
 
-**Commit Management**
+### Commit Management
 
  1. [git diff explained in picture](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#git-diff-explained-in-picture)
  1. [Reset local repo to match Remote](https://github.com/jonyeezs/gitreference/wiki/Commit-Management#reset-local-repo-to-match-remote)
@@ -69,7 +69,7 @@
 
 ***
 
-**Log**
+### Log
 
  1. [Find logs with filter](https://github.com/jonyeezs/gitcheat/wiki/Log#find-logs-with-filter)
  1. [Find all commits for a file](https://github.com/jonyeezs/gitcheat/wiki/Log#find-all-commits-for-a-file)
@@ -80,7 +80,7 @@
 
 ***
 
-**Tagging**
+### Tagging
 
  1. [Create a tag](https://github.com/jonyeezs/gitcheat/wiki/Tag#tag-latest-commit)
  1. [List tags](https://github.com/jonyeezs/gitcheat/wiki/Tag#list-tags)
