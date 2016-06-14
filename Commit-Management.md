@@ -17,7 +17,7 @@ git branch my-saved-work
 
 Now your work is saved on the branch "my-saved-work" in case you decide you want it back (or want to look at it later or diff it against your updated branch).
 
-# Add only specific files from the unstage list
+# Add only selected files from the a list of other unstaged files
 `git add -i`
 
 Use the awesome interactive mode! It's quite self explanatory but you can [read more about it here!](https://git-scm.com/book/en/v2/Git-Tools-Interactive-Staging#Staging-and-Unstaging-Files)
