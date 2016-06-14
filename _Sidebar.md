@@ -1,26 +1,26 @@
-**Contents**
+## Contents
 
-***
+[**Get your Git up**](https://github.com/jonyeezs/gitcheat/wiki/Getting-your-Git-up)
 
-1. [**Get your Git up**](https://github.com/jonyeezs/gitcheat/wiki/Getting-your-Git-up)
+[**Common conventions in this Cheatsheet**](https://github.com/jonyeezs/gitcheat/wiki#common-conventions-in-this-cheatsheet)
 
-2. [**Common conventions in this Cheatsheet**](https://github.com/jonyeezs/gitcheat/wiki#common-conventions-in-this-cheatsheet)
-
-3. **Useful stuff and housekeeping** 
+**Useful stuff and housekeeping** 
 
  1. [Remove all non-existent remote-tracking branch from local](https://github.com/jonyeezs/gitcheat/wiki/Useful-stuff-and-housekeeping#remove-all-non-existent-remote-tracking-branch-from-local)
  1. [Clean-up local branches](https://github.com/jonyeezs/gitcheat/wiki/Useful-stuff-and-housekeeping#clean-up-local-branches)
  1. [Cleanup unnecessary files and optimize the local repository](https://github.com/jonyeezs/gitcheat/wiki/Useful-stuff-and-housekeeping#cleanup-unnecessary-files-and-optimize-the-local-repository)
 
-1. [**Git Transport Overview**](https://github.com/jonyeezs/gitcheat/wiki/Git-Transport-Overview)
+[**Git Transport Overview**](https://github.com/jonyeezs/gitcheat/wiki/Git-Transport-Overview)
 
-1. [**Gitk - repository browser**](https://github.com/jonyeezs/gitreference/wiki/Gitk)
+[**Gitk - repository browser**](https://github.com/jonyeezs/gitreference/wiki/Gitk)
 
-1. [**Create**](https://github.com/jonyeezs/gitcheat/wiki/Create)
+[**Create**](https://github.com/jonyeezs/gitcheat/wiki/Create)
+
+[**How to Bisect**](https://github.com/jonyeezs/gitreference/wiki/How-to-Bisect)
 
 ***
 
-4. **Syncing**
+**Syncing**
 
  1. [Merge or Rebase?](https://github.com/jonyeezs/gitcheat/wiki/Syncing#merge-or-rebase)
  1. [Push](https://github.com/jonyeezs/gitcheat/wiki/Syncing#push)
@@ -32,7 +32,7 @@
 
 ***
 
-5. **Branching**
+**Branching**
 
  1. [If can't checkout new remote branch](https://github.com/jonyeezs/gitcheat/wiki/Branching#if-cant-checkout-new-remote-branch)
  1. [Merge branches](https://github.com/jonyeezs/gitcheat/wiki/Branching#merge-branches)
@@ -43,7 +43,7 @@
 
 ***
 
-6. **Stashing**
+**Stashing**
 
  1. [Saving](https://github.com/jonyeezs/gitcheat/wiki/Stashing#saving)
  1. [Show diffs](https://github.com/jonyeezs/gitcheat/wiki/Stashing#show-diffs)
@@ -51,7 +51,7 @@
 
 ***
 
-7. **Commit Management**
+**Commit Management**
 
  1. [git diff explained in picture](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#git-diff-explained-in-picture)
  1. [Reset local repo to match Remote](https://github.com/jonyeezs/gitreference/wiki/Commit-Management#reset-local-repo-to-match-remote)
@@ -69,7 +69,7 @@
 
 ***
 
-8. **Log**
+**Log**
 
  1. [Find logs with filter](https://github.com/jonyeezs/gitcheat/wiki/Log#find-logs-with-filter)
  1. [Find all commits for a file](https://github.com/jonyeezs/gitcheat/wiki/Log#find-all-commits-for-a-file)
@@ -80,14 +80,10 @@
 
 ***
 
-9. **Tagging**
+**Tagging**
 
  1. [Create a tag](https://github.com/jonyeezs/gitcheat/wiki/Tag#tag-latest-commit)
  1. [List tags](https://github.com/jonyeezs/gitcheat/wiki/Tag#list-tags)
  1. [List tags and its commit hash](https://github.com/jonyeezs/gitcheat/wiki/Tag#list-tags-and-its-commit-hash)
  1. [Show tag information, commits, description, etc](https://github.com/jonyeezs/gitcheat/wiki/Tag#show-tag-information-commits-description-etc)
  1. [Checkout to a tag](https://github.com/jonyeezs/gitcheat/wiki/Tag#checkout-to-a-tag)
-
-***
-
-10. [**How to Bisect**](https://github.com/jonyeezs/gitreference/wiki/How-to-Bisect)
