@@ -1,10 +1,12 @@
 **Contents**
 
+***
+
 1. [**Get your Git up**](https://github.com/jonyeezs/gitcheat/wiki/Getting-your-Git-up)
 
-1. [**Common conventions in this Cheatsheet**](https://github.com/jonyeezs/gitcheat/wiki#common-conventions-in-this-cheatsheet)
+2. [**Common conventions in this Cheatsheet**](https://github.com/jonyeezs/gitcheat/wiki#common-conventions-in-this-cheatsheet)
 
-1. **Useful stuff and housekeeping** 
+3. **Useful stuff and housekeeping** 
 
  1. [Remove all non-existent remote-tracking branch from local](https://github.com/jonyeezs/gitcheat/wiki/Useful-stuff-and-housekeeping#remove-all-non-existent-remote-tracking-branch-from-local)
  1. [Clean-up local branches](https://github.com/jonyeezs/gitcheat/wiki/Useful-stuff-and-housekeeping#clean-up-local-branches)
@@ -16,7 +18,9 @@
 
 1. [**Create**](https://github.com/jonyeezs/gitcheat/wiki/Create)
 
-1. **Syncing**
+***
+
+4. **Syncing**
 
  1. [Merge or Rebase?](https://github.com/jonyeezs/gitcheat/wiki/Syncing#merge-or-rebase)
  1. [Push](https://github.com/jonyeezs/gitcheat/wiki/Syncing#push)
@@ -26,7 +30,9 @@
  1. [git pull error: ref refs/remote/{branchatfault} is at {hash} but expected {hash}](https://github.com/jonyeezs/gitcheat/wiki/Syncing#git-pull-error-ref-refsremotebranchatfault-is-at-hash-but-expected-hash)
  1. [Your branch and origin have diverged; and can't pull remote](https://github.com/jonyeezs/gitcheat/wiki/Syncing/_edit#your-branch-and-origin-have-diverged-and-cant-pull-remote)
 
-1. **Branching**
+***
+
+5. **Branching**
 
  1. [If can't checkout new remote branch](https://github.com/jonyeezs/gitcheat/wiki/Branching#if-cant-checkout-new-remote-branch)
  1. [Merge branches](https://github.com/jonyeezs/gitcheat/wiki/Branching#merge-branches)
@@ -35,13 +41,17 @@
  1. [Delete](https://github.com/jonyeezs/gitcheat/wiki/Branching#delete)
  1. [Show all completely merged branches in current branch](https://github.com/jonyeezs/gitcheat/wiki/Branching#show-all-completely-merged-branches-with-current-branch)
 
-1. **Stashing**
+***
+
+6. **Stashing**
 
  1. [Saving](https://github.com/jonyeezs/gitcheat/wiki/Stashing#saving)
  1. [Show diffs](https://github.com/jonyeezs/gitcheat/wiki/Stashing#show-diffs)
  1. [Pop, Drop, like it's hot](https://github.com/jonyeezs/gitcheat/wiki/Stashing#pop-drop-like-its-hot)
 
-1. **Commit Management**
+***
+
+7. **Commit Management**
 
  1. [git diff explained in picture](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#git-diff-explained-in-picture)
  1. [Reset local repo to match Remote](https://github.com/jonyeezs/gitreference/wiki/Commit-Management#reset-local-repo-to-match-remote)
@@ -57,7 +67,9 @@
  1. [Squash your own commits](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management/#squash-your-own-commits)
  1. [Clear untracked files (by stashing)](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#clear-untracked-files)
 
-1. **Log**
+***
+
+8. **Log**
 
  1. [Find logs with filter](https://github.com/jonyeezs/gitcheat/wiki/Log#find-logs-with-filter)
  1. [Find all commits for a file](https://github.com/jonyeezs/gitcheat/wiki/Log#find-all-commits-for-a-file)
@@ -66,7 +78,9 @@
  1. [See recently used branches (i.e. branches ordered by most recent commit)](https://github.com/jonyeezs/gitcheat/wiki/Log#see-recently-used-branches-ie-branches-ordered-by-most-recent-commit)
  1. [View archived of previous commits' position you have been](https://github.com/jonyeezs/gitcheat/wiki/Log#view-archived-of-previous-commits-position-you-have-been)
 
-1. **Tagging**
+***
+
+9. **Tagging**
 
  1. [Create a tag](https://github.com/jonyeezs/gitcheat/wiki/Tag#tag-latest-commit)
  1. [List tags](https://github.com/jonyeezs/gitcheat/wiki/Tag#list-tags)
@@ -74,4 +88,6 @@
  1. [Show tag information, commits, description, etc](https://github.com/jonyeezs/gitcheat/wiki/Tag#show-tag-information-commits-description-etc)
  1. [Checkout to a tag](https://github.com/jonyeezs/gitcheat/wiki/Tag#checkout-to-a-tag)
 
-1. [**How to Bisect**](https://github.com/jonyeezs/gitreference/wiki/How-to-Bisect)
+***
+
+10. [**How to Bisect**](https://github.com/jonyeezs/gitreference/wiki/How-to-Bisect)
