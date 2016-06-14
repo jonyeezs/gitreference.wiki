@@ -17,7 +17,12 @@ git branch my-saved-work
 
 Now your work is saved on the branch "my-saved-work" in case you decide you want it back (or want to look at it later or diff it against your updated branch).
 
-# Add only staged files (both modified and deleted) to commit (ignores untracked)
+# Add only specific files from the unstage list
+`git add -i`
+
+Use the awesome interactive mode! It's quite self explanatory but you can [read more about it here!](https://git-scm.com/book/en/v2/Git-Tools-Interactive-Staging#Staging-and-Unstaging-Files)
+
+# Add only all unstaged files AND ignore untracked files to commit
 `git add -u`
 
 # Add a file despite listed in gitignore
