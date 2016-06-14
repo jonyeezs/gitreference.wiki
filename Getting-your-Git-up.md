@@ -48,6 +48,12 @@ Have a read of this [blog post](http://psung.blogspot.com.au/2011/02/reducing-me
 
 `git config --global merge.conflictstyle diff3`
 
+## Beautify Diffs (git version 2.9 and later)
+
+`git config interactive.diffFilter diff-highlight`
+
+[Read more here](https://github.com/blog/2188-git-2-9-has-been-released#beautiful-diffs)
+
 ## Setting up your mergetool. I use [meld](http://meldmerge.org/)
 
 It's good to have meld in your environmental variable so you can just call it from console as well.
