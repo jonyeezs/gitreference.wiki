@@ -1,6 +1,8 @@
 # Git Diff Explained in picture
 ![](https://github.com/jonyeezs/gitcheat/blob/master/images/gitdiff.png)
 
+Still not sure what index, workspace, etc means? Maybe have a look at the [git transport overview](https://github.com/jonyeezs/gitreference/wiki/Git-Transport-Overview)
+
 # Reset local repo to match Remote
 
 ```
