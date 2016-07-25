@@ -80,3 +80,5 @@ I'm a doofus, sometimes i accidentally clean files i want. To stop making me mak
 ```git stash save --keep-index --include-untracked 'recycle bin'```
 
 I recommend making this an alias. Here's mine: `git config --global alias.trash "git stash save --keep-index --include-untracked 'recycle bin'"`
+
+If you want another alias to trash any current work in the index just remove `--keep-index`
