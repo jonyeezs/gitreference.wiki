@@ -23,6 +23,7 @@
 ### Syncing
 
  1. [Merge or Rebase?](https://github.com/jonyeezs/gitcheat/wiki/Syncing#merge-or-rebase)
+ 1. [Understanding Merge/Rebase Conflicts](https://github.com/jonyeezs/gitreference/wiki/Syncing#understanding-mergerebase-conflict)
  1. [Push](https://github.com/jonyeezs/gitcheat/wiki/Syncing#push)
  1. [Push a commit to another branch](https://github.com/jonyeezs/gitreference/wiki/Syncing#push-a-commit-to-another-branch)
  1. [Pull using Merge](https://github.com/jonyeezs/gitcheat/wiki/Syncing#pull-using-mergebranch)
