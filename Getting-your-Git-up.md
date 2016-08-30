@@ -64,7 +64,7 @@ Have a read of this [blog post](http://psung.blogspot.com.au/2011/02/reducing-me
 It's good to have meld in your environmental variable so you can just call it from console as well.
  ```
 git config --global merge.tool meld
-git config --global  diff.guitool meld --diff $BASE $LOCAL --diff $BASE $MERGED
+git config --global diff.guitool meld
  ```
 
 ### Make alias to open your merge tool
