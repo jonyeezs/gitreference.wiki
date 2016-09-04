@@ -19,10 +19,25 @@ git branch my-saved-work
 
 Now your work is saved on the branch "my-saved-work" in case you decide you want it back (or want to look at it later or diff it against your updated branch).
 
-# Add only selected files from the a list of other unstaged files
+# Add only selected files from the a list of other unstaged files (-and more!)
 `git add -i`
 
-Use the awesome interactive mode! It's quite self explanatory but you can [read more about it here!](https://git-scm.com/book/en/v2/Git-Tools-Interactive-Staging#Staging-and-Unstaging-Files)
+Use the awesome interactive mode! It has a whole lot more features. It's quite self explanatory but you can [read more about it here!](https://git-scm.com/book/en/v2/Git-Tools-Interactive-Staging#Staging-and-Unstaging-Files)
+
+# Ignore files from the add and commit process
+to ignore: `git update-index --assume-unchanged -- <filepath>`
+
+to un-ignore: `git update-index --no-assume-unchanged -- <filepath>`
+
+This will ignore the file for changes to show in your add and commit status. If you do a `git add --all`, it won't take account of ignored files.
+
+As this is quite the long command, i recommend getting it into an alias:
+```
+git config --global alias.ignore 'update-index --assume-unchanged --'
+git config --global alias.unignore 'update-index --no-assume-unchanged --'
+```
+
+>Git will fail (gracefully) in case it needs to modify this file in the index e.g. when merging in a commit; thus, in case the assumed-untracked file is changed upstream, you will need to handle the situation manually.
 
 # Add only all unstaged files AND ignore untracked files to commit
 `git add -u`
