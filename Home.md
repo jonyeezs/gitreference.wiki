@@ -24,3 +24,4 @@ If you want to know what the naming convention of your branch is, type in `git b
 
 ## Some Cool websites
 [Visualized git examples](http://onlywei.github.io/explain-git-with-d3)
+[Git Reflow - simplify your git process with easy commands](https://github.com/reenhanced/gitreflow)
