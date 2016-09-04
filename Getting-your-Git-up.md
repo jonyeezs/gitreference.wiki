@@ -76,3 +76,25 @@ git config --global alias.mg 'mergetool -y'
  ```
 git config --global alias.df 'difftool -y'
  ```
+
+## Beautify your git log
+
+`Git log` is pretty ugly in my opinion. I have iterate a few formats for this, from heaps of information and now I've moved on to something more concise. 
+
+If you want to get a nice graph of the branching I'd suggest to just use `gitk` or some other tool you're familiar with.
+
+This setting will get you a quick nice summary of the commits.
+```
+git log --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
+```
+
+Add an alias to save you the hassle in remember that!: 
+```
+git config --global alias.lg "log --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit"
+```
+
+And you can add in log options. Here are a few useful ones:
+
+* `--graph`: So you still want to see nice branching graphs
+* `-p`: Want to see source changes?
+* `--no-merges`: Don't want to see those pesky merge noise.
