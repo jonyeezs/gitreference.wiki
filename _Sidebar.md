@@ -59,6 +59,7 @@
  1. [git diff explained in picture](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#git-diff-explained-in-picture)
  1. [Reset local repo to match Remote](https://github.com/jonyeezs/gitreference/wiki/Commit-Management#reset-local-repo-to-match-remote)
  1. [Add only selected files from the a list of other unstaged files](https://github.com/jonyeezs/gitreference/wiki/Commit-Management#add-only-selected-files-from-the-a-list-of-other-unstaged-files)
+1. [Ignore files from the add and commit process](https://github.com/jonyeezs/gitreference/wiki/Commit-Management#ignore-files-from-the-add-and-commit-process)
  1. [Add only all unstaged files AND ignore untracked files to commit](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#add-only-staged-files-both-modified-and-deleted-to-commit-ignores-untracked)
  1. [Add a file despite listed in gitignore](https://github.com/jonyeezs/gitreference/wiki/Commit-Management#add-a-file-despite-listed-in-gitignore)
  1. [View details of commits in local repo](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#view-details-of-commits)
