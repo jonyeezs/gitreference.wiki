@@ -14,7 +14,9 @@ Now you should have an rsa public key in your default file location to use.
 
 Options below are config changes. You can change them in file.
 
-To find the file: `git config --global --edit` should tell you the exact location no matter what kind of setup you have--just look at what file comes up in your editor. 
+To find the file: `git config --global --edit` should tell you the exact location no matter what kind of setup you have--just look at what file comes up in your editor.
+
+I'm sharing my [.gitconfig](https://gist.github.com/jonyeezs/7ccda28ea28c40dd3fb99e0df0d2e57d). It has my settings and my aliases.
 
 ## Set your Identity
   ```
