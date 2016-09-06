@@ -99,4 +99,5 @@ And you can add in log options. Here are a few useful ones:
 
 * `--graph`: So you still want to see nice branching graphs
 * `-p`: Want to see source changes?
+* `--stat`: Want to see source but in summary?
 * `--no-merges`: Don't want to see those pesky merge noise.
