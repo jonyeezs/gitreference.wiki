@@ -32,7 +32,7 @@
  1. [Pull with rebase](https://github.com/jonyeezs/gitcheat/wiki/Syncing#pull-with-rebase)
  1. [git pull error: ref refs/remote/{branchatfault} is at {hash} but expected {hash}](https://github.com/jonyeezs/gitcheat/wiki/Syncing#git-pull-error-ref-refsremotebranchatfault-is-at-hash-but-expected-hash)
  1. [Your branch and origin have diverged; and can't pull remote](https://github.com/jonyeezs/gitreference/wiki/Syncing#your-branch-and-origin-have-diverged-and-cant-pull-remote)
-
+ 1. [Sync with a forked branch](https://github.com/jonyeezs/gitreference/wiki/Syncing#sync-with-a-forked-branch)
 ***
 
 ### Branching
@@ -43,6 +43,7 @@
  1. [Switch to a branch](https://github.com/jonyeezs/gitcheat/wiki/Branching#switch-to-a-branch)
  1. [Delete](https://github.com/jonyeezs/gitcheat/wiki/Branching#delete)
  1. [Show all completely merged branches in current branch](https://github.com/jonyeezs/gitcheat/wiki/Branching#show-all-completely-merged-branches-with-current-branch)
+ 1. [Remote branch not up to date with original forked-from branch](https://github.com/jonyeezs/gitreference/wiki/Branching#remote-branch-not-up-to-date-with-original-forked-from-branch)
 
 ***
 
