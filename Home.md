@@ -28,3 +28,5 @@ If you want to know what the naming convention of your branch is, type in `git b
 [Git Reflow - simplify your git process with easy commands](https://github.com/reenhanced/gitreflow)
 
 [Moar git tips](https://github.com/git-tips/tips#show-helpful-guides-that-come-with-git)
+
+[Git Extras - An extension to your Git commands](https://github.com/tj/git-extras)
