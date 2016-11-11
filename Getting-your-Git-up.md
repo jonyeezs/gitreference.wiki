@@ -31,9 +31,11 @@ Install [atom](https://atom.io/) version 1.7 and above.
 Preference on this may vary over time. One of the peeves is the load time of atom to just edit something minor.
 
   ```
-git config --global core.editor "atom --wait"
+git config --global core.editor "atom --wait --safe"
   ```
 `--wait` to return to your console when atom closes.
+
+`--safe` will run it in safe-mode ie. not load packages for quicker load-up.
 
 You can test how opening it in atom feels with this command `git config -e`
 
