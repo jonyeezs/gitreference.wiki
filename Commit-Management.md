@@ -3,10 +3,18 @@
 
 Still not sure what index, workspace, etc means? Maybe have a look at the [git transport overview](https://github.com/jonyeezs/gitreference/wiki/Git-Transport-Overview)
 
-# Add only selected files from the a list of other unstaged files (-and more!)
-`git add -i`
+# Unstage files that can't be reset
 
-Use the awesome interactive mode! It has a whole lot more features. It's quite self explanatory but you can [read more about it here!](https://git-scm.com/book/en/v2/Git-Tools-Interactive-Staging#Staging-and-Unstaging-Files)
+Usually due to the EOL control characters conflicting with remote or something. Google has much to say about this.
+
+Try changing your git config `git config core.filemode false`
+
+Or reload your whole local repo with this:
+
+```
+git rm --cached -r .
+git reset --hard <remote>/<branch> # eg: git reset --hard origin/master
+```
 
 # Ignore files from the add and commit process
 to ignore: `git update-index --assume-unchanged -- <filepath>`
@@ -22,6 +30,11 @@ git config --global alias.unignore 'update-index --no-assume-unchanged --'
 ```
 
 >Git will fail (gracefully) in case it needs to modify this file in the index e.g. when merging in a commit; thus, in case the assumed-untracked file is changed upstream, you will need to handle the situation manually.
+
+# Add only selected files from the a list of other unstaged files (-and more!)
+`git add -i`
+
+Use the awesome interactive mode! It has a whole lot more features. It's quite self explanatory but you can [read more about it here!](https://git-scm.com/book/en/v2/Git-Tools-Interactive-Staging#Staging-and-Unstaging-Files)
 
 # Add only all unstaged files AND ignore untracked files to commit
 `git add -u`
@@ -39,19 +52,6 @@ Not sure why I'd want to do this. But i cam across a situation where i wanted to
 # View changes of file in staging
 
 ```git diff --staged <filename>```
-
-# Unstage files that can't be checkout
-
-Usually due to the EOL control characters conflicting with remote or something. Google has much to say about this.
-
-Try changing your git config `git config core.filemode false`
-
-Or reload your whole local repo with this:
-
-```
-git rm --cached -r .
-git reset --hard <remote>/<branch> # eg: git reset --hard origin/master
-```
 
 # Delete commit by reset
 
