@@ -3,22 +3,6 @@
 
 Still not sure what index, workspace, etc means? Maybe have a look at the [git transport overview](https://github.com/jonyeezs/gitreference/wiki/Git-Transport-Overview)
 
-# Reset local repo to match Remote
-
-```
-git fetch origin
-git reset --hard origin/<branch>
-```
-
-If you want to save your current branch's state before doing this (just in case), you can do:
-
-```
-git commit -a -m "Saving my work, just in case"
-git branch my-saved-work
-```
-
-Now your work is saved on the branch "my-saved-work" in case you decide you want it back (or want to look at it later or diff it against your updated branch).
-
 # Add only selected files from the a list of other unstaged files (-and more!)
 `git add -i`
 
@@ -69,11 +53,42 @@ git rm --cached -r .
 git reset --hard <remote>/<branch> # eg: git reset --hard origin/master
 ```
 
+# Delete commit by reset
+
+```git reset --hard <commit>``` Use this if you don't want to keep that commit changes. Specify the commit as you would with soft.
+
+# Delete untracked files (by stashing)
+
+I'm a doofus, sometimes i accidentally clean files i want. To stop making me make mistakes, instead of cleaning them, we'll stash it (like a recycle bin!) and i can go and drop it in the future.
+ 
+```git stash save --keep-index --include-untracked 'recycle bin'```
+
+I recommend making this an alias. Here's mine: `git config --global alias.trash "git stash save --keep-index --include-untracked 'recycle bin'"`
+
+If you want another alias to trash any current work in the index just remove `--keep-index`
+
 # Revert a commit that's already in remote
 
 ```git revert <hash>```
 
 use `-n` if you want to revert more than one commit. This won't push a commit just yet but make changes to your index/staging first, so you can revert multiple hashes into one commit.
+
+
+# Reset local repo to match Remote
+
+```
+git fetch origin
+git reset --hard origin/<branch>
+```
+
+If you want to save your current branch's state before doing this (just in case), you can do:
+
+```
+git commit -a -m "Saving my work, just in case"
+git branch my-saved-work
+```
+
+Now your work is saved on the branch "my-saved-work" in case you decide you want it back (or want to look at it later or diff it against your updated branch).
 
 # Reset commits to staging without affecting any current changes in the workspace
 
@@ -85,17 +100,3 @@ commit asd235
 commit fs34ws
 </pre>
 and you wish to reset asd235, set `<commit>` to fs34ws. Or use `HEAD~1` as hash to reset 1 commit before the head
-
-# Delete commit by reset
-
-```git reset --hard <commit>``` Use this if you don't want to keep that commit changes. Specify the commit as you would with soft.
-
-# Clear untracked files (by stashing)
-
-I'm a doofus, sometimes i accidentally clean files i want. To stop making me make mistakes, instead of cleaning them, we'll stash it (like a recycle bin!) and i can go and drop it in the future.
- 
-```git stash save --keep-index --include-untracked 'recycle bin'```
-
-I recommend making this an alias. Here's mine: `git config --global alias.trash "git stash save --keep-index --include-untracked 'recycle bin'"`
-
-If you want another alias to trash any current work in the index just remove `--keep-index`
