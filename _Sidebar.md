@@ -69,7 +69,7 @@
  1. [Add a file despite listed in gitignore](https://github.com/jonyeezs/gitreference/wiki/Commit-Management#add-a-file-despite-listed-in-gitignore)
 
 **Viewing Scenarios**
- 1. [View details of commits in local repo](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#view-details-of-commits)
+ 1. [View details of commits in local repo](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#view-details-of-commits-in-local-repo)
  1. [View changes of file in staging](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#view-changes-of-file-in-staging)
 
 **Deleting Scenarios**
