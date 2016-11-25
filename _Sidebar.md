@@ -62,16 +62,19 @@
  1. [git diff explained in picture](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#git-diff-explained-in-picture)
  1. [Unstage files that can't be reset](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#unstage-files-that-cant-be-reset)
  1. [Ignore files from the add and commit process](https://github.com/jonyeezs/gitreference/wiki/Commit-Management#ignore-files-from-the-add-and-commit-process)
+
 #### Adding Scenarios
  1. [Add only selected files from the a list of other unstaged files](https://github.com/jonyeezs/gitreference/wiki/Commit-Management#add-only-selected-files-from-the-a-list-of-other-unstaged-files)
  1. [Add only all unstaged files AND ignore untracked files to commit](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#add-only-staged-files-both-modified-and-deleted-to-commit-ignores-untracked)
  1. [Add a file despite listed in gitignore](https://github.com/jonyeezs/gitreference/wiki/Commit-Management#add-a-file-despite-listed-in-gitignore)
+
 #### Viewing Scenarios
  1. [View details of commits in local repo](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#view-details-of-commits)
  1. [View changes of file in staging](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#view-changes-of-file-in-staging)
 #### Deleting Scenarios
  1. [Delete commit by reset](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#delete-commit-by-reset)
  1. [Delete untracked files (by stashing)](https://github.com/jonyeezs/gitreference/wiki/Commit-Management#clear-untracked-files-by-stashing)
+
 #### Reverting/Resetting Scenarios
  1. [Revert a commit that's already in remote](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#revert-a-commit-thats-already-in-remote)
  1. [Reset local repo to match Remote](https://github.com/jonyeezs/gitreference/wiki/Commit-Management#reset-local-repo-to-match-remote)
