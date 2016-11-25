@@ -25,3 +25,7 @@ Runs a number of housekeeping tasks within the current repository, such as compr
 
 Users are encouraged to run this task on a regular basis within each repository to maintain good disk space utilization and good operating performance.
 _(taken straight from the man)_
+
+# If you add by patching and want to know how to manual edit hunks
+
+http://joaquin.windmuller.ca/2011/11/16/selectively-select-changes-to-commit-with-git-or-imma-edit-your-hunk
