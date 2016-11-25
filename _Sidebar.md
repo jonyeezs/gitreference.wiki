@@ -11,6 +11,7 @@
  1. [Remove all non-existent remote-tracking branch from local](https://github.com/jonyeezs/gitcheat/wiki/Useful-stuff-and-housekeeping#remove-all-non-existent-remote-tracking-branch-from-local)
  1. [Clean-up local branches](https://github.com/jonyeezs/gitcheat/wiki/Useful-stuff-and-housekeeping#clean-up-local-branches)
  1. [Cleanup unnecessary files and optimize the local repository](https://github.com/jonyeezs/gitcheat/wiki/Useful-stuff-and-housekeeping#cleanup-unnecessary-files-and-optimize-the-local-repository)
+ 2. [If you add by patching and want to know how to manual edit hunks](https://github.com/jonyeezs/gitreference/wiki/Useful-stuff-and-housekeeping#if-you-add-by-patching-and-want-to-know-how-to-manual-edit-hunks)
 
 [**Git Transport Overview**](https://github.com/jonyeezs/gitcheat/wiki/Git-Transport-Overview)
 
