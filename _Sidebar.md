@@ -67,6 +67,7 @@
  1. [Add only selected files from the a list of other unstaged files](https://github.com/jonyeezs/gitreference/wiki/Commit-Management#add-only-selected-files-from-the-a-list-of-other-unstaged-files)
  1. [Add only all unstaged files AND ignore untracked files to commit](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#add-only-staged-files-both-modified-and-deleted-to-commit-ignores-untracked)
  1. [Add a file despite listed in gitignore](https://github.com/jonyeezs/gitreference/wiki/Commit-Management#add-a-file-despite-listed-in-gitignore)
+ 1. [Being good at updating diff header for --patch [e]dit](https://github.com/jonyeezs/gitreference/wiki/Commit-Management/_edit#being-good-at-updating-diff-header-for---patch-edit)
 
 **Viewing Scenarios**
  1. [View details of commits in local repo](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#view-details-of-commits-in-local-repo)
