@@ -45,6 +45,14 @@ Not sure why I'd want to do this. But i cam across a situation where i wanted to
 
 `git add --force my/ignore/file.foo`
 
+# Being good at updating diff header for `--patch` [e]dit
+
+This should allow you to quickly modify the hunks to select the parts you want.
+
+* If you remove a line that starts with + then subtract one to the new line count (last digit of the hunk’s header).
+* If you remove a line that starts with - then add one to the new line count (last digit of the hunk’s header).
+* Don’t remove the other lines (reference lines).
+
 # View details of commits in local repo
 
 ```git log <remote>/<branch>..HEAD``` eg: git log origin/master..HEAD
