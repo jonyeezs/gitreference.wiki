@@ -32,3 +32,5 @@ If you want to know what the naming convention of your branch is, type in `git b
 [Very very useful git alias](https://hackernoon.com/lesser-known-git-commands-151a1918a60#.iqyqz0w0p). I'm not even gonna copy this into my references because this is worthwhile looking on your own.
 
 [Git Extras - An extension to your Git commands](https://github.com/tj/git-extras)
+
+[diff-so-fancy - beautifies your console diff](https://github.com/so-fancy/diff-so-fancy). My setting are in my [config](https://gist.github.com/jonyeezs/7ccda28ea28c40dd3fb99e0df0d2e57d)
