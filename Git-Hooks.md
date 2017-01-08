@@ -9,8 +9,8 @@ Here's a quick explanation of what it is: hooks to run before/after your git com
 
 ### Some reading materials
 
-[conceptual explanation](https://www.atlassian.com/git/tutorials/git-hooks/conceptual-overview)
-[http://githooks.com/](http://githooks.com/)
+* [conceptual explanation](https://www.atlassian.com/git/tutorials/git-hooks/conceptual-overview)
+* [http://githooks.com/](http://githooks.com/)
 
 
 Below are a few hooks I use for the different dev stack i work on
