@@ -28,13 +28,17 @@ Below are a few hooks I use for the different dev stack i work on:
 ### npm install after a change in the package.json
 
 **hooks/post-merge**
-```powershell
+```bash
 #!/bin/sh
 
 # git hook to run a command after `git pull` if a specified file was changed
 # Run `chmod +x post-merge` to make it executable then put it into `.git/hooks/`.
 
-$changed_file = git diff-tree -r --name-only --no-commit-id ORIG_HEAD HEAD
+changed_files="$(git diff-tree -r --name-only --no-commit-id ORIG_HEAD HEAD)"
 
- if (($changed_file | grep -c 'package.json') -ne 0) {npm install; write-host 'You might want to npm update too!' -foregroundcolor "magenta"}
+check_run() {
+	echo "$changed_files" | grep --quiet "$1" && eval "$2"
+}
+
+check_run package.json "npm install"
 ```
