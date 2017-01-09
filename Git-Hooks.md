@@ -30,6 +30,7 @@ Below are a few hooks I use for the different dev stack i work on:
 **hooks/post-merge**
 ```bash
 #!/bin/sh
+# MIT © Sindre Sorhus - sindresorhus.com
 
 # git hook to run a command after `git pull` if a specified file was changed
 # Run `chmod +x post-merge` to make it executable then put it into `.git/hooks/`.
