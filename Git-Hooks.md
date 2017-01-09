@@ -13,13 +13,15 @@ Here's a quick explanation of what it is: hooks to run before/after your git com
 * [http://githooks.com/](http://githooks.com/)
 
 
-Below are a few hooks I use for the different dev stack i work on.
+# Simple Hooks
 
 The goals are:
 
 1. to automate task that are good to check but usually i forget to do.
 1. Try not to rely on external libraries to operate the hooks
 1. Works for Windows with git bash for windows
+
+Below are a few hooks I use for the different dev stack i work on:
 
 ## JS, Angular, Gulp, ESLint, NPM
 
