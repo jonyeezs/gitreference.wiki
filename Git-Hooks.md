@@ -23,9 +23,7 @@ The goals are:
 
 ## JS, Angular, Gulp, ESLint, NPM
 
-### Post-merge
-
-#### npm install after a change in the package.json
+### npm install after a change in the package.json
 
 **hooks/post-merge**
 ```powershell
