@@ -83,7 +83,7 @@ REM_PATTERN='^\[-.*-\]$'
 run_test() {
     report=$($1)
     result=$?
-    echo "$report" | grep "$2"
+    echo "$report" | grep --color=auto "$2"
     exit $result
 }
 
