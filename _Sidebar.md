@@ -33,6 +33,7 @@
  1. [Understanding Merge/Rebase Conflicts](https://github.com/jonyeezs/gitreference/wiki/Syncing#understanding-mergerebase-conflict)
  1. [Push](https://github.com/jonyeezs/gitcheat/wiki/Syncing#push)
  1. [Push a commit to another branch](https://github.com/jonyeezs/gitreference/wiki/Syncing#push-a-commit-to-another-branch)
+ 1. [Force push with love](https://github.com/jonyeezs/gitreference/wiki/Syncing#force-push-with-love)
  1. [Pull using Merge](https://github.com/jonyeezs/gitcheat/wiki/Syncing#pull-using-mergebranch)
  1. [Pull with rebase](https://github.com/jonyeezs/gitcheat/wiki/Syncing#pull-with-rebase)
  1. [git pull error: ref refs/remote/{branchatfault} is at {hash} but expected {hash}](https://github.com/jonyeezs/gitcheat/wiki/Syncing#git-pull-error-ref-refsremotebranchatfault-is-at-hash-but-expected-hash)
