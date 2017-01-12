@@ -1,11 +1,19 @@
 I'm not going to regurgitate what others have posted.
 
-Here's a quick explanation of what it is: hooks to run before/after your git commands are executed
+Here's a quick explanation..
+
+### what it is
+hooks to run before/after your git commands are executed
 
 ### Why is this useful?
 
 * It's good to have sanity checks done automatically before you your code is public.
 * Run mundane commands you would do before or after a git command
+
+### How to use it
+In your local repository, go to `.git/hooks`. They are just bash files. See [list of available hooks](https://git-scm.com/docs/githooks#_hooks).
+
+Just replace the file or remove the `.sample` extension and rewrite its file.
 
 ### Some reading materials
 
