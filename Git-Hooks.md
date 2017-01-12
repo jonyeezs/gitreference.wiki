@@ -82,14 +82,43 @@ fi
 ```bash
 #!/bin/sh
 #
-# Hook to stop commits if any console. code and debugger; lines are found
+# Hook to stop commits if any debug code is left behind
+#
+# As well it prevents focus specs to be added
+#
+# This hook has two functions:
+# 1. check for debug lines
+# 2. check for focused specs
+#
+# Both function expects two parameters:
+# 1. the file type
+# 2. the regex to look for
+#
+# FIXME: the check_debug for some reason can't diff on the parameter ¯\_(ツ)_/¯
 
-RESULT="$(git diff --cached '*.js' | grep -E '(console\.log|debugger)')"
+EXIT_VALUE=0
 
-if [ ! -z "$RESULT" ]; then
-    echo -e "\e[31m\tWarning, the commit contains a debug code. Please remove before commiting.\e[0m"
-    exit 1
-fi
+check_debug() {
+    debug_result="$(git diff --cached "**.js" | egrep "^\+" | grep -E $2)"
+    if [ ! -z "$debug_result" ]; then
+        echo -e "\e[31m\tWarning, the commit contains debug code. Please remove before commiting.\e[0m"
+        EXIT_VALUE=1
+    fi
+}
+
+check_fspec() {
+    fspec_result="$(git diff --cached $1 | egrep "^\+" | grep -E $2)"
+    if [ ! -z "$fspec_result" ]; then
+        echo -e "\e[31m\tWarning, the commit contains focused specs. Please fix this before commiting.\e[0m"
+        EXIT_VALUE=1
+    fi    
+}
+
+check_debug **.js "(debugger)"
+
+check_fspec *.spec.js "(fdescribe|fit|fcontext)"
+
+exit $EXIT_VALUE
 ```
 
 ### gulp unit before pushing all your commits
