@@ -76,7 +76,7 @@ fi
 #
 # Hook to stop commits if any console. code and debugger; lines are found
 
-RESULT="$(git diff --cached '*.js' | grep -E '(console|debugger)')"
+RESULT="$(git diff --cached '*.js' | grep -E '(console\.log|debugger)')"
 
 if [ ! -z "$RESULT" ]; then
     echo -e "\e[31m\tWarning, the commit contains a debug code. Please remove before commiting.\e[0m"
