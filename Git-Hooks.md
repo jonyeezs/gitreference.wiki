@@ -47,18 +47,25 @@ MOD_PATTERN='^.+(\[-|\{\+).*$'
 ADD_PATTERN='^\{\+.*\+\}$'
 REM_PATTERN='^\[-.*-\]$'
 
+NPM_DEPENDENCIES_FOLDER='node_modules'
+
  check_run() {
     changed_files="$(git diff --word-diff --unified=0 ORIG_HEAD HEAD $1 | sed -nr \
         -e "s/$MOD_PATTERN/modified/p" \
         -e "s/$ADD_PATTERN/added/p" \
         -e "s/$REM_PATTERN/removed/p" \
         | sort | uniq -c)"
-        
- 	echo "$changed_files" | grep --quiet "added" && echo -e "\e[33mFound new lines in \e[1m$1\e[0m. Running \e[7mnpm install\e[0m" && eval "$2"
+
+    echo "$changed_files" | grep --quiet "added" && echo -e "\e[33mFound new lines in \e[1m$1\e[0m. Running \e[7mnpm install\e[0m" && eval "$2"
     echo "$changed_files" | grep --quiet "modified" && echo -e "\e[33mFound modified lines in \e[1m$1\e[0m. Running \e[7mnpm update\e[0m" && eval "$3"
  }
  
- check_run package.json "npm install" "npm update"
+if [ ! -d "$NPM_DEPENDENCIES_FOLDER" ]; then
+    echo -e "\e[33mNo $NPM_DEPENDENCIES_FOLDER folder found\e[0m. Running \e[7mnpm install\e[0m"
+    npm install
+else    
+    check_run package.json "npm install" "npm update"
+fi
 ```
 
 ### gulp unit before pushing all your commits
