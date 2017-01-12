@@ -68,6 +68,22 @@ else
 fi
 ```
 
+### ensure you don't leave debug code when committing
+
+**hooks/pre-commit**
+```bash
+#!/bin/sh
+#
+# Hook to stop commits if any console. code and debugger; lines are found
+
+RESULT="$(git diff --cached '*.js' | grep -E '(console|debugger)')"
+
+if [ ! -z "$RESULT" ]; then
+    echo -e "\e[31m\tWarning, the commit contains a debug code. Please remove before commiting.\e[0m"
+    exit 1
+fi
+```
+
 ### gulp unit before pushing all your commits
 
 **hooks/pre-push**
