@@ -155,6 +155,7 @@ run_test "gulp unit" "Executed [0-9].* of [0-9].*"
 
 ### Ensure successful build and test are all run before pushing to remote
 
+**hooks/pre-push**
 ```bash
 #!/bin/sh
 # https://gist.github.com/akfish/8435506
