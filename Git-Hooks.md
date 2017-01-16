@@ -192,13 +192,7 @@ safeRunCommand() {
     fi
 }
 
-ProjectSolution="src/GSF.CertificateStore.sln"
-
 TestsContainer="src/**/bin/*/*.*.Tests.dll"
-
-# Build
-echo -e "\e[33mValidating build...\e[0m"
-safeRunCommand $MSBuild $ProjectRoot/$ProjectSolution
 
 # Test
 echo -e "\e[33mRunning test before pushing...\e[0m"
