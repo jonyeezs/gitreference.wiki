@@ -193,7 +193,7 @@ safeRunCommand() {
 }
 
 # Build
-ProjectSolution="src/GSF.CertificateStore.sln"
+ProjectSolution="<YOUR *.SLN FILE!>"
 echo -e "\e[33mValidating build...\e[0m"
 safeRunCommand $MSBuild $ProjectRoot/$ProjectSolution
 
