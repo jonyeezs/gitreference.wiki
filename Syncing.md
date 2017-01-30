@@ -28,6 +28,23 @@ Diff view | Meld | What it means
 [meld]: https://github.com/jonyeezs/gitreference/wiki/Getting-your-Git-up#setting-up-your-mergetool-i-use-meld
 [threeway]: https://github.com/jonyeezs/gitreference/wiki/Getting-your-Git-up#show-the-common-ancestor-when-git-merge
 
+# Rebase branch off another branch
+
+Only do this if you're the only one working on this branch. This will cause some bad syncing for others.
+
+Make sure the branch you wish to rebase off is up-to-date.
+
+```
+git checkout <branchToRebaseOff>
+git pull origin <branchToRebaseOff>
+```
+
+Then checkout your branch and rebase your changes
+
+```
+git checkout <branchToRebaseOff> <branchYouAreWorkingOn>
+```
+
 # Push
 ```git push origin <branch>```
 
