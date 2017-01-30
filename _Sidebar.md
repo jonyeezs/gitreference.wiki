@@ -32,6 +32,7 @@
 
  1. [Merge or Rebase?](https://github.com/jonyeezs/gitcheat/wiki/Syncing#merge-or-rebase)
  1. [Understanding Merge/Rebase Conflicts](https://github.com/jonyeezs/gitreference/wiki/Syncing#understanding-mergerebase-conflict)
+ 1. [Rebase branch off another branch](https://github.com/jonyeezs/gitreference/wiki/Syncing#rebase-branch-off-another-branch)
  1. [Push](https://github.com/jonyeezs/gitcheat/wiki/Syncing#push)
  1. [Push a commit to another branch](https://github.com/jonyeezs/gitreference/wiki/Syncing#push-a-commit-to-another-branch)
  1. [Force push with love](https://github.com/jonyeezs/gitreference/wiki/Syncing#force-push-with-love)
