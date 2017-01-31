@@ -15,6 +15,10 @@ In your local repository, go to `.git/hooks`. They are just bash files. See [lis
 
 Just replace the file or remove the `.sample` extension and rewrite its file.
 
+#### Ok I got hooks now. What if i don't want to be crippled by it?
+
+If you still want to have the commands to complete without running the hooks, most commands have a `--no-verify` parameter that you can include to bypass the hooks.
+
 ### Some reading materials
 
 * [conceptual explanation](https://www.atlassian.com/git/tutorials/git-hooks/conceptual-overview)
