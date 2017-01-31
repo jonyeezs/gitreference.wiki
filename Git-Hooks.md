@@ -155,7 +155,7 @@ echo -e "\e[33mRunning test before pushing...\e[0m"
 run_test "gulp unit" "Executed [0-9].* of [0-9].*"
 ```
 
-## .Net - C#
+## .Net - CSharp
 
 ### Ensure successful build and test are all run before pushing to remote
 
