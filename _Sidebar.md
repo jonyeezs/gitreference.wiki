@@ -87,6 +87,7 @@
 
 **Reverting/Resetting Scenarios**
  1. [Revert a commit that's already in remote](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#revert-a-commit-thats-already-in-remote)
+ 1. [Revert a merged branch](https://github.com/jonyeezs/gitreference/wiki/Commit-Management#revert-a-merged-branch)
  1. [Reset local repo to match Remote](https://github.com/jonyeezs/gitreference/wiki/Commit-Management#reset-local-repo-to-match-remote)
  1. [Reset commits to staging without affecting any current changes in the orkspace](https://github.com/jonyeezs/gitcheat/wiki/Commit-Management#reset-commits-to-staging-without-affecting-any-current-changes-in-the-workspace)
 
