@@ -81,6 +81,15 @@ If you want another alias to trash any current work in the index just remove `--
 
 use `-n` if you want to revert more than one commit. This won't push a commit just yet but make changes to your index/staging first, so you can revert multiple hashes into one commit.
 
+# Revert a merged branch
+
+``git revert -m 1 <merge-commit>``
+
+Run that command on the branch that commit was merged into.
+
+>With ‘-m 1’ we tell git to revert to the first parent of the mergecommit on the master branch. -m 2 would specify to revert to the first parent on the develop branch where the merge came from initially.
+
+_(taken from https://www.christianengvall.se/undo-pushed-merge-git/)_
 
 # Reset local repo to match Remote
 
