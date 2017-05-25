@@ -3,10 +3,14 @@ These are base on my preferences.
 * Ensure you have your git bin in your environmental variables first.
 
 ## Add in your SSH keys - to use SSH clone option
+
+In git bash:
+
 ```
+mkdir .ssh
 ssh-keygen -t rsa -C "your_email@example.com"
 # Don't use a passphrase (just press enter)
-# Choose the default file location.
+Enter file in which to save the key (/h//.ssh/id_rsa): /c/Users/<thea>/.ssh/id_rsa
 ```
 Now you should have an rsa public key in your default file location to use.
 
