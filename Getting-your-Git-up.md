@@ -22,6 +22,9 @@ To find the file: `git config --global --edit` should tell you the exact locatio
 
 I'm sharing my [.gitconfig](https://gist.github.com/jonyeezs/7ccda28ea28c40dd3fb99e0df0d2e57d). It has my settings and my aliases.
 
+**NOTE** If you have issues accessing the .gitconfig file, you need to do this:
+[Set HOME to the folder](https://stackoverflow.com/questions/4050905/changing-gitconfig-location-on-windows)
+
 ## Set your Identity
   ```
 git config --global user.name "John Doe"
