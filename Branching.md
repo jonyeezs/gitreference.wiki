@@ -31,7 +31,7 @@ A trick is to use `rebase --onto`.
 
 * **newstuff** - as the new branch you wish to rebase off. Note: this will become your new working branch.
 * **original** - as the old branch your feature was based off.
-* **feature** - will be the reference for what topicC HEAD will be
+* **feature** - will be the reference for what `newstuff` HEAD will be rebased off
 
 ```
 before:
