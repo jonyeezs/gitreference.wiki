@@ -42,7 +42,7 @@ git config --global core.editor "atom --wait --safe"
   ```
 `--wait` to return to your console when atom closes.
 
-`--safe` will run it in safe-mode ie. not load packages for quicker load-up.
+`--safe` if your PC sucks and takes forever to load all the packages (as mine is), use this because it doesn't load any packages
 
 You can test how opening it in atom feels with this command `git config -e`
 
