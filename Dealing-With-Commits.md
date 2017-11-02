@@ -39,6 +39,14 @@ Use the awesome interactive mode! It has a whole lot more features. It's quite s
 # Add only all unstaged files AND ignore untracked files to commit
 `git add -u`
 
+# Make a quick change to a previous commit by rebase
+
+1. Make and stage changes
+2. `git commit --fixup <commithash_to_append_on>
+  * This will create a commit with the same message as <commithash_to_append_on>; prepended with 'fixup!'
+3. `git rebase -i --autosquash` to squash the fixups
+4. Resolve any conflict as usual during a rebase process.  
+
 # Add a file despite listed in gitignore
 
 Not sure why I'd want to do this. But i cam across a situation where i wanted to add a file from bin. But most cases think why you're doing this. You most probably not need to add ignored files.
