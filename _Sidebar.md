@@ -74,6 +74,7 @@
 **Adding**
  1. [Add only selected files from the a list of other unstaged files](https://github.com/jonyeezs/gitreference/wiki/Dealing-With-Commits#add-only-selected-files-from-the-a-list-of-other-unstaged-files)
  1. [Add only all unstaged files AND ignore untracked files to commit](https://github.com/jonyeezs/gitreference/wiki/Dealing-With-Commits#add-only-staged-files-both-modified-and-deleted-to-commit-ignores-untracked)
+ 1. [Make a quick change to a previous commit by rebase](https://github.com/jonyeezs/gitreference/wiki/Dealing-With-Commits#make-a-quick-change-to-a-previous-commit-by-rebase)
  1. [Add a file despite listed in gitignore](https://github.com/jonyeezs/gitreference/wiki/Dealing-With-Commits#add-a-file-despite-listed-in-gitignore)
  1. [Cherry-pick a range](https://github.com/jonyeezs/gitreference/wiki/Dealing-With-Commits#cherry-pick-a-range)
  1. [Being good at updating diff header for --patch [e]dit](https://github.com/jonyeezs/gitreference/wiki/Dealing-With-Commits#being-good-at-updating-diff-header-for---patch-edit)
