@@ -41,8 +41,8 @@ Use the awesome interactive mode! It has a whole lot more features. It's quite s
 
 # Make a quick change to a previous commit by rebase
 
-1. Make and stage changes
-2. `git commit --fixup <commithash_to_append_on>
+1. Stage changes
+2. `git commit --fixup <commithash_to_append_on>`
   * This will create a commit with the same message as <commithash_to_append_on>; prepended with 'fixup!'
 3. `git rebase -i --autosquash` to squash the fixups
 4. Resolve any conflict as usual during a rebase process.  
