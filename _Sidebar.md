@@ -109,6 +109,7 @@
 ### Tagging
 
  1. [Create a tag](https://github.com/jonyeezs/gitreference/wiki/Tag#tag-latest-commit)
+ 1. [Delete a tag in remote](https://github.com/jonyeezs/gitreference/wiki/Tag#delete-a-tag-in-remote)
  1. [List tags](https://github.com/jonyeezs/gitreference/wiki/Tag#list-tags)
  1. [List tags and its commit hash](https://github.com/jonyeezs/gitreference/wiki/Tag#list-tags-and-its-commit-hash)
  1. [Show tag information, commits, description, etc](https://github.com/jonyeezs/gitreference/wiki/Tag#show-tag-information-commits-description-etc)
