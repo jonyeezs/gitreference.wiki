@@ -8,6 +8,13 @@ Tags aren't automatically moved to remote so we'll have to push it.
 
 **To tag a previous commit** just add the commit hash at the end.
 
+# Delete a tag in remote
+
+```
+git tag -d <tagname>
+git push origin :refs/tags/<tagname>
+```
+
 # List tags
 ```git tag -l```
 
