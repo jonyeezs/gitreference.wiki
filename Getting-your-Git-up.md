@@ -13,6 +13,10 @@ Enter file in which to save the key (/h//.ssh/id_rsa): /c/Users/<thea>/.ssh/id_r
 ```
 Now you should have an rsa public key in your default file location to use.
 
+## Setting up GPG for signing commits
+
+See this [post by Mitchell Cash](https://mitchellcash.com/2017/01/31/you-need-a-passphrase-fixing-an-issue-when-signing-git-commits-on-a-mac.html) on how to.
+
 ## Updating the gitconfig
 
 Options below are config changes. You can change them in file.
