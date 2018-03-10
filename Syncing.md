@@ -1,7 +1,7 @@
 # Merge or Rebase?
 ![](https://github.com/jonyeezs/gitcheat/blob/master/images/rebase-or-merge.png)
 
-Another pro-tip: If anyone other than you is working on the same branch, best **not** to do a rebase.
+Another pro-tip: Never rebase on a "public" branch (ie, the master branch, release branch, a branch that is forked by OSS).
 
 # Understanding Merge/Rebase Conflict
 
@@ -81,15 +81,20 @@ Ensure you're on the &lt;branch&gt; you're trying to pull in the new changes fro
 
 During this process you can check the diff before the merge: `git diff <branch> <remote>/<branch>`
 
-# Pull with rebase
-
-Only use when:
-
-1. your changes do not deserve a separate branch
-3. or when the merge changes are very small
+# How to pull when someone has changed the history (ie rebase/squash) on the remote
 
 ```
-git pull --rebase origin <remote>/<branch>
+git pull -r
+```
+
+_Tested on Git v2.14.1 and later_
+
+Want to know more, [read here](https://mergebase.com/doing-git-wrong/2018/03/07/fun-with-git-pull-rebase/).
+
+To make this the default `pull` method: 
+
+```
+git config --global pull.rebase true
 ```
 
 # git pull error: 'ref refs/remote/{branchatfault} is at {hash} but expected {hash}'
