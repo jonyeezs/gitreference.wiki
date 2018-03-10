@@ -37,7 +37,7 @@
  1. [Push a commit to another branch](https://github.com/jonyeezs/gitreference/wiki/Syncing#push-a-commit-to-another-branch)
  1. [Force push with love](https://github.com/jonyeezs/gitreference/wiki/Syncing#force-push-with-love)
  1. [Pull using Merge](https://github.com/jonyeezs/gitreference/wiki/Syncing#pull-using-mergebranch)
- 1. [Pull with rebase](https://github.com/jonyeezs/gitreference/wiki/Syncing#pull-with-rebase)
+ 1. [How to pull when someone has changed the history on the remote](https://github.com/jonyeezs/gitreference/wiki/Syncing#how-to-pull-when-someone-has-changed-the-history-ie-rebasesquash-on-the-remote)
  1. [git pull error: ref refs/remote/{branchatfault} is at {hash} but expected {hash}](https://github.com/jonyeezs/gitreference/wiki/Syncing#git-pull-error-ref-refsremotebranchatfault-is-at-hash-but-expected-hash)
  1. [Your branch and origin have diverged; and can't pull remote](https://github.com/jonyeezs/gitreference/wiki/Syncing#your-branch-and-origin-have-diverged-and-cant-pull-remote)
  1. [Sync with a forked branch](https://github.com/jonyeezs/gitreference/wiki/Syncing#sync-with-a-forked-branch)
